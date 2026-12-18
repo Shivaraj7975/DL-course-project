@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+dev-dist/
+*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.db
+
+# Secrets and data (never commit)
+.env
+ml/data/*
+!ml/data/.gitkeep
+ml/out/
+ml/export/node_modules/
+kaggle.json
+*.npz
+replays/**/*.webm
+replays/**/*.mp4
+
+# OS
+.DS_Store

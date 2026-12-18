@@ -1,0 +1,5 @@
+# CI / tests: the reference code and the pure-numpy pre-processing (no TensorFlow needed).
+numpy>=1.26
+pandas>=2.0
+pytest>=8
+ruff>=0.5

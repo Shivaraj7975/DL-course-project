@@ -1,0 +1,27 @@
+[project]
+name = "sajag-api"
+version = "0.1.0"
+requires-python = ">=3.11"
+# Mirrors requirements.txt; Vercel installs from here when [project] exists.
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.30",
+    "SQLAlchemy>=2.0,<3",
+    "pydantic>=2.7,<3",
+    "psycopg[binary]>=3.2,<4",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]  # FastAPI Depends() in defaults is idiomatic
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.vercel.scripts]
+build = "python vercel_build.py"

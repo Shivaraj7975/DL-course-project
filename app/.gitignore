@@ -1,0 +1,10 @@
+node_modules
+dist
+dev-dist
+public/models/face_landmarker.task
+public/models/eye_state
+public/models/face_recognition
+public/mediapipe-wasm
+public/replays
+*.local
+*.tsbuildinfo
